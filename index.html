@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Remove this noindex tag only after attorney review and approval to launch. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f4eb">
+<title>Peck Introductions | Ryan Peck, Introduction Consultant</title>
+<meta name="claude:search" content="A one-page website for an independent business introduction service that connects private-company owners with buyers. Visitors choose an owner or buyer path, read how an introduction works, and request a private conversation through a short form. Warm paper background, dark green ink and serif headlines, like a personal letter. Also called a finder or deal introduction landing page.">
+<meta name="description" content="I'm Ryan Peck, an independent introduction consultant in Walnut, California. I introduce private-company owners to buyers. I don't represent either side.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peck Introductions | Ryan Peck">
+<meta property="og:description" content="I introduce private-company owners to buyers. I don't represent either side. Request a private conversation.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Peck Introductions | Ryan Peck">
+<meta name="twitter:description" content="Private-company introductions by Ryan Peck in Walnut, California. Request a private conversation.">
+<style>
+:root {
+  color-scheme: light;
+  --paper:#f7f4eb; --white:#fffdf7; --ink:#20352c; --muted:#4c5a51;
+  --line:#bcbcaf; --clay:#90442f; --soft:#e8eee2;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+html { scroll-padding-block:1rem calc(6.5rem + env(safe-area-inset-bottom)) }
+body { margin:0; padding-bottom:calc(4.75rem + env(safe-area-inset-bottom)); background:var(--paper); color:var(--ink); font:1rem/1.6 var(--sans) }
+a { color:inherit; text-underline-offset:.23em }
+a:hover { text-decoration-thickness:.13em }
+:focus-visible { outline:3px solid var(--clay); outline-offset:4px }
+.skip { position:fixed; inset:.5rem auto auto .5rem; z-index:5; padding:.6rem 1rem; background:var(--white); clip-path:inset(50%) }
+.skip:focus { clip-path:none }
+.wrap { width:min(100% - 2rem,69rem); margin-inline:auto }
+.mast { border-bottom:1px solid var(--line) }
+.mast .wrap { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:3.6rem }
+.brand { display:inline-flex; align-items:center; gap:.65rem; min-height:44px; text-decoration:none; font:1.2rem/1.1 var(--serif) }
+.mark { width:1.75rem; height:1.75rem; flex:none; color:var(--clay) }
+.mast .desktop-cta { display:none }
+h1,h2,h3 { margin:0; font-family:var(--serif); font-weight:400; line-height:1.08 }
+h1 { font-size:clamp(2.35rem,8vw,5.25rem); letter-spacing:-.045em; max-width:15ch }
+h2 { font-size:clamp(2rem,5vw,3.3rem); letter-spacing:-.035em }
+h3 { font-size:1.5rem }
+p { margin:.7rem 0 0 }
+.eyebrow { margin:0 0 .75rem; color:var(--clay); font-size:.76rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase }
+.hero { padding-block:clamp(1.5rem,6vw,5.2rem) }
+.hero-grid,.two,.contact-grid { display:grid; gap:1.15rem }
+.scope { max-width:38rem; margin:1rem 0; border-left:3px solid var(--clay); padding-left:.85rem }
+.tagline,.note-card p,.quiet,.setup { color:var(--muted) }
+.choose { margin-top:1.15rem; display:flex; flex-wrap:wrap; gap:.65rem }
+.button { display:inline-flex; justify-content:center; align-items:center; min-height:46px; padding:.65rem 1rem; border:1px solid var(--ink); border-radius:.35rem; background:var(--ink); color:var(--white); font:700 1rem/1.25 var(--sans); text-align:center; text-decoration:none; cursor:pointer }
+.button:hover { background:#345344 }
+.button.outline { background:transparent; color:var(--ink) }
+.button.outline:hover { background:var(--soft) }
+.button:disabled { opacity:.65; cursor:wait }
+.note-card,.path-card { padding:1.2rem; border:1px solid var(--line); border-radius:.4rem }
+.note-card { align-self:end; background:var(--soft) }
+.note-card::before { content:""; display:block; width:2.1rem; border-top:3px solid var(--clay); margin-bottom:.9rem }
+.note-card h2 { font-size:1.5rem }
+.band { border-top:1px solid var(--line); padding-block:clamp(2rem,5vw,4rem) }
+.path-card { background:var(--white); display:flex; flex-direction:column; align-items:flex-start }
+.path-card h2 { font-size:2rem }
+.path-card .action { display:inline-flex; align-items:center; min-height:44px; margin-top:auto; padding-block:.65rem; font-weight:700 }
+.steps { display:grid; gap:.8rem 1.5rem; padding:0; margin:1.35rem 0 0; list-style:none; counter-reset:step }
+.steps li { counter-increment:step; border-top:1px solid var(--line); padding:.85rem 0 .5rem; display:grid; grid-template-columns:2.2rem minmax(0,1fr); gap:.55rem }
+.steps li::before { content:counter(step,decimal-leading-zero); color:var(--clay); font-weight:750; font-variant-numeric:tabular-nums }
+.steps p { margin-top:.25rem }
+.quiet { max-width:48rem; margin-top:1.25rem }
+.bio { background:var(--soft) }
+.portrait { margin:.35rem 0 0; min-height:12rem; padding:1.25rem; display:grid; justify-items:center; align-content:center; gap:.6rem; border:1px dashed var(--muted); border-radius:5.5rem 5.5rem .4rem .4rem; background:var(--paper) }
+.portrait svg { width:5.5rem; height:auto; color:var(--clay) }
+.placeholder { font-size:.85rem; font-weight:700; overflow-wrap:anywhere }
+.faq { margin-top:1rem; border-top:1px solid var(--line) }
+details { border-bottom:1px solid var(--line) }
+summary { min-height:44px; padding:.8rem 0; font-weight:700; cursor:pointer }
+details p { margin:0 0 1rem; max-width:46rem }
+.contact { background:var(--white) }
+.contact-grid { align-items:start }
+.contact-info { font-style:normal; margin-top:1rem }
+.form-shell { min-width:0; padding:1rem; border:1px solid var(--line); border-radius:.4rem; background:var(--paper) }
+form,.fields { display:grid; gap:.85rem }
+fieldset { border:0; margin:0; padding:0; min-inline-size:0 }
+legend { padding:0; margin-bottom:.55rem; font-weight:750 }
+.form-section { border-top:1px solid var(--line); padding-top:.65rem }
+.form-section legend { padding-right:.5rem; margin-bottom:0 }
+label { display:grid; gap:.25rem; min-width:0; font-weight:650 }
+input,select,textarea { width:100%; min-width:0; min-height:46px; padding:.48rem .6rem; background:var(--white); color:var(--ink); border:1px solid #69756b; border-radius:.25rem; font:inherit; font-weight:400 }
+textarea { min-height:6rem; resize:vertical }
+.choice { display:flex; align-items:flex-start; gap:.55rem; min-height:44px; font-weight:600; padding-block:.45rem }
+.choice input { width:1.2rem; min-height:0; height:1.2rem; flex:none; margin:.2rem 0 0; accent-color:var(--ink) }
+.role-options { display:flex; flex-wrap:wrap; gap:.2rem 1rem }
+.form-shell .button { width:100% }
+.form-note,.status { margin:0 }
+.status { font-weight:700 }
+.setup { margin:0 0 .8rem }
+.privacy { margin-top:1.4rem; max-width:49rem }
+footer { padding-block:2rem; background:#eae8dc; border-top:1px solid var(--line) }
+footer h2 { font-size:1.7rem }
+footer p { max-width:58rem; font-size:.94rem }
+.footer-line { border-top:1px solid var(--line); padding-top:.8rem; margin-top:1.25rem }
+.dock { position:fixed; inset:auto 0 0; z-index:3; padding:.55rem 1rem calc(.55rem + env(safe-area-inset-bottom)); border-top:1px solid var(--line); background:var(--paper) }
+.dock .button { display:flex; max-width:28rem; margin-inline:auto }
+@media (min-width:40rem) {
+  .wrap { width:min(100% - 3rem,69rem) }
+  .two,.steps,.fields { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .wide { grid-column:1 / -1 }
+  .form-shell,.path-card,.note-card { padding:1.4rem }
+}
+@media (min-width:52rem) {
+  html { scroll-padding-block:1rem }
+  body { padding-bottom:0 }
+  .mast .desktop-cta { display:inline-flex }
+  .dock { display:none }
+  .hero-grid { grid-template-columns:minmax(0,1.8fr) minmax(0,.8fr); gap:3rem }
+  .contact-grid { grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr); gap:2.5rem }
+  .bio .two { grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr); align-items:center; gap:3rem }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M2 26V6h10v20M20 26V6h10v20M2 26h10m8 0h10M12 16h8"/>
+      </svg>
+      Peck Introductions
+    </a>
+    <a class="button desktop-cta" href="#contact">Request a private conversation</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Ryan Peck · Walnut, California</p>
+        <h1 id="headline">I introduce private-company owners to buyers.</h1>
+        <!-- ATTORNEY REVIEW: required opening disclosure begins. -->
+        <p class="scope">I make introductions. I'm not a broker, and I don't represent either side. You and your own advisors handle value, terms and closing.</p>
+        <!-- ATTORNEY REVIEW: required opening disclosure ends. -->
+        <p class="tagline">A private conversation comes first.</p>
+        <nav class="choose" aria-label="Choose your path">
+          <a class="button outline" href="#owners">I’m an owner</a>
+          <a class="button outline" href="#buyers">I’m a buyer</a>
+        </nav>
+      </div>
+      <aside class="note-card" aria-labelledby="received-email">
+        <h2 id="received-email">Did I email you?</h2>
+        <p>I reach out directly to owners and buyers. If you’d rather start by replying to my email, that works too.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" aria-label="For owners and buyers">
+    <div class="wrap two">
+      <article class="path-card" id="owners" tabindex="-1">
+        <p class="eyebrow">For owners</p>
+        <h2>You can be just curious.</h2>
+        <p>I talk with owners of established private companies and startup founders considering an exit. You don’t need a timetable or a decision to start.</p>
+        <p>I don’t need financials or an asking price for a first conversation. You can leave your company name out of the form. I won’t share your identity or company name with a buyer without your approval.</p>
+        <a class="action" href="#contact" data-role="owner" aria-label="Request a private conversation as an owner">Request a private conversation</a>
+      </article>
+      <article class="path-card" id="buyers" tabindex="-1">
+        <p class="eyebrow">For buyers</p>
+        <h2>Tell me what you’re looking for.</h2>
+        <p>I talk with private equity buyers, family offices and strategic acquirers that intend to control and actively run what they buy. I don’t work with passive investors or people raising capital.</p>
+        <p>Share your acquisition criteria: industry, company size, geography and transaction type. I use those criteria to guide my outreach. If I come across a possible fit, you’ll see a short, anonymous summary first.</p>
+        <a class="action" href="#contact" data-role="buyer" aria-label="Request a private conversation as a buyer">Request a private conversation</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="process">
+    <div class="wrap">
+      <p class="eyebrow">What to expect</p>
+      <h2 id="process">How an introduction works</h2>
+      <ol class="steps" role="list">
+        <li><div><strong>I talk with the owner.</strong><p>I reach out, or you contact me. We talk about whether you’re open to a conversation with a buyer and what kind of buyer would suit you.</p></div></li>
+        <li><div><strong>The buyer shares acquisition criteria.</strong><p>If you’re a buyer, tell me the industries, company sizes, locations and types of transactions you’re looking for.</p></div></li>
+        <li><div><strong>The buyer sees an anonymous summary first.</strong><p>If there may be a fit, the buyer sees a short summary that leaves out the company name, asking price and any hard deadline.</p></div></li>
+        <!-- ATTORNEY REVIEW: agreement and financial disclosure sequence. -->
+        <li><div><strong>The buyer signs two written agreements.</strong><p>The buyer signs a nondisclosure agreement and a written success fee agreement. Full financials are shared only after both are signed.</p></div></li>
+        <li><div><strong>I make the introduction.</strong><p>Once the agreements are signed and the owner approves sharing their identity and company name, I can introduce the two sides.</p></div></li>
+        <li><div><strong>You and your own advisors decide.</strong><p>The owner and buyer handle valuation, diligence, negotiation, documents and closing with their own attorneys, accountants and other professionals.</p></div></li>
+      </ol>
+      <p class="quiet">Opportunities come from my direct outreach and sourcing relationships. General areas of interest include home services, distribution, equipment, industrial and consumer businesses.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-label="Confidentiality and fees">
+    <div class="wrap two">
+      <article class="path-card">
+        <p class="eyebrow">Confidentiality</p>
+        <h2>Your company stays unnamed at first.</h2>
+        <p>The first summary doesn’t name your company. I don’t share your identity or company name with a buyer without your approval.</p>
+      </article>
+      <article class="path-card">
+        <p class="eyebrow">Fees</p>
+        <!-- ATTORNEY REVIEW: fee wording begins. -->
+        <h2>There’s no upfront charge.</h2>
+        <p>You don’t owe anything for talking with me. If a success fee applies, it’s payable only if the transaction closes. The amount, conditions and who pays vary by transaction and are set out in a written agreement before I make an introduction.</p>
+        <!-- ATTORNEY REVIEW: fee wording ends. -->
+      </article>
+    </div>
+  </section>
+
+  <section class="band bio" aria-labelledby="about">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">The person behind the email</p>
+        <h2 id="about">I’m Ryan Peck.</h2>
+        <p>I’m an independent introduction consultant based in Walnut, California. I work on my own, mostly from my phone. I reach out directly and listen to what owners and buyers are looking for.</p>
+        <p>Some conversations take months, or longer. I don’t push a timeline, and you don’t have to decide anything on a first call.</p>
+      </div>
+      <figure class="portrait">
+        <svg viewBox="0 0 100 108" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M17 100V43a33 33 0 0 1 66 0v57ZM24 91h52"/>
+          <circle cx="50" cy="45" r="12"/>
+          <path d="M28 83c2-11 10-19 22-19s20 8 22 19"/>
+        </svg>
+        <figcaption class="placeholder">[PHOTO OF RYAN]</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="questions">
+    <div class="wrap">
+      <h2 id="questions">Common questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Are you a broker?</summary>
+          <p>No. I’m an introduction consultant. I’m not a broker and I don’t represent either side.</p>
+        </details>
+        <!-- ATTORNEY REVIEW: FAQ fee wording begins. -->
+        <details>
+          <summary>Who pays you, and when?</summary>
+          <p>There’s no upfront charge. Who pays, how much and under what conditions vary by transaction. Those terms are set out in a written agreement before I make an introduction. If a success fee applies, it’s payable only if the transaction closes.</p>
+        </details>
+        <!-- ATTORNEY REVIEW: FAQ fee wording ends. -->
+        <details>
+          <summary>Am I committing to anything by talking with you?</summary>
+          <p>No. A conversation creates no agreement and doesn’t commit you to an introduction or a transaction.</p>
+        </details>
+        <details>
+          <summary>When does a buyer learn my company’s name?</summary>
+          <p>Not in the first summary. I share your company’s name with a buyer only if you approve it.</p>
+        </details>
+        <details>
+          <summary>Can you tell me what my business is worth?</summary>
+          <p>No. If you need a valuation, speak with a qualified valuation professional.</p>
+        </details>
+        <details>
+          <summary>Will you negotiate for me?</summary>
+          <p>No. I don’t negotiate. You and your own professionals handle price and terms.</p>
+        </details>
+        <details>
+          <summary>Why did I get an email from you, and how do I stop them?</summary>
+          <p>I email owners to ask whether they’re open to a conversation and buyers to learn what they’re looking for. If you don’t want any more emails from me, reply and ask me to stop. I’ll take you off my list.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact" aria-labelledby="contact-title" tabindex="-1">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="contact-title">Request a private conversation</h2>
+          <p>A few general details are enough to start. If I’ve already emailed you, you can reply directly.</p>
+          <address class="contact-info">
+            Email: <span class="placeholder">[BUSINESS EMAIL]</span><br>
+            Phone or scheduling: <span class="placeholder">[PHONE OR BOOKING LINK]</span>
+          </address>
+          <!-- ATTORNEY REVIEW: geographic availability wording. -->
+          <p class="quiet">Whether we can help depends on the type of transaction and the laws of the states involved.</p>
+        </div>
+
+        <div class="form-shell">
+          <p id="setup-note" class="setup">Preview: the form isn’t connected yet. <span class="placeholder">[FORM ADDRESS]</span></p>
+          <noscript><p>JavaScript is needed to use this form. If I’ve already emailed you, you can reply directly.</p></noscript>
+          <form id="inquiry" method="post" novalidate hidden>
+            <fieldset>
+              <legend>Which best describes you?</legend>
+              <div class="role-options">
+                <label class="choice"><input type="radio" name="role" value="owner" checked> <span>I’m an owner</span></label>
+                <label class="choice"><input type="radio" name="role" value="buyer"> <span>I’m a buyer</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>Contact details</legend>
+              <div class="fields">
+                <label>Name <input name="name" autocomplete="name" maxlength="120" required></label>
+                <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+                <label>Phone (optional unless you prefer a call) <input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+                <label>Preferred way to be contacted
+                  <select name="contact_preference" required>
+                    <option value="">Choose one</option>
+                    <option value="email">Email</option>
+                    <option value="phone">Phone</option>
+                  </select>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section" id="owner-fields">
+              <legend>About your company</legend>
+              <div class="fields">
+                <label>Industry <input name="owner_industry" maxlength="160" required></label>
+                <label>State <input name="owner_state" maxlength="80" required></label>
+                <label>General timing
+                  <select name="owner_timing" required>
+                    <option value="">Choose one</option>
+                    <option>Just curious</option>
+                    <option>Open to talking now</option>
+                    <option>Thinking ahead</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </label>
+                <label>Company name (optional) <input name="owner_company" autocomplete="organization" maxlength="160"></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section" id="buyer-fields" hidden disabled>
+              <legend>Acquisition criteria</legend>
+              <div class="fields">
+                <label>Firm name <input name="buyer_firm" autocomplete="organization" maxlength="160" required></label>
+                <label>Type of buyer
+                  <select name="buyer_type" required>
+                    <option value="">Choose one</option>
+                    <option>Private equity</option>
+                    <option>Family office</option>
+                    <option>Strategic acquirer</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+                <label>Industries <input name="buyer_industries" maxlength="200" required></label>
+                <label>Company size range <input name="buyer_size" maxlength="120" required></label>
+                <label>Locations <input name="buyer_locations" maxlength="200" required></label>
+                <label>Type of transaction (optional) <input name="buyer_transaction_type" maxlength="160"></label>
+                <label class="wide">Do you plan to control and actively run the company?
+                  <select name="buyer_control" required>
+                    <option value="">Choose one</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </label>
+              </div>
+            </fieldset>
+
+            <label>Message (optional) <textarea name="message" maxlength="2000"></textarea></label>
+            <div hidden><label>Leave this blank <input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
+            <label class="choice">
+              <input type="checkbox" name="acknowledgment" value="yes" required>
+              <span>I understand this is an introduction service, not a broker or advisor, and that submitting this form creates no agreement.</span>
+            </label>
+            <p class="form-note" id="form-note">Please don't send confidential documents or financials through this form.</p>
+            <button class="button" type="submit" aria-describedby="form-note">Request a private conversation</button>
+            <p class="status" id="form-status" role="status" aria-atomic="true"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- ATTORNEY REVIEW: confirm this draft against the actual form provider and data practices. -->
+      <aside class="privacy" aria-labelledby="privacy-title">
+        <h3 id="privacy-title">Privacy notice — draft for attorney review</h3>
+        <p>The form collects your contact details and preferences, the owner or buyer information you enter, your acknowledgment and any message you include. I use this information to respond and consider possible introductions. I don’t sell it. You can ask me to delete it by emailing me or replying to my email. A form provider processes submissions and sends them to me. I don’t share an owner’s identity with a buyer without the owner’s approval.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <!-- ATTORNEY REVIEW: required full disclosure begins. -->
+    <h2>Disclosure</h2>
+    <p>Peck Introductions is a business introduction service operated by Ryan Peck, an individual. Ryan Peck is not a licensed business broker or real estate broker, a registered broker-dealer, an investment adviser, an attorney or an accountant. He does not represent or act as agent for any owner or buyer. He does not value businesses, negotiate price or terms, structure transactions, perform due diligence, arrange financing, or give legal, tax, accounting or investment advice. He does not hold or transfer funds or securities.</p>
+    <p>Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any business, security or real estate. Information about a business comes from its owner and is not independently verified. Each party is responsible for its own due diligence and should rely on its own licensed professionals. No introduction or transaction is guaranteed.</p>
+    <p>Ryan Peck may receive a success fee if a transaction closes. The amount, the conditions and who pays are set out in a written agreement before an introduction is made. Services are not available in every state or for every transaction.</p>
+    <!-- ATTORNEY REVIEW: required full disclosure ends. -->
+    <p class="footer-line">Peck Introductions · Walnut, California · <span class="placeholder">[DOMAIN]</span></p>
+  </div>
+</footer>
+
+<div class="dock"><a class="button" href="#contact">Request a private conversation</a></div>
+
+<script>
+/* FORM ADDRESS: paste the HTTPS submission endpoint here. Leave blank in preview.
+   Configure it to accept multipart POST from this page's origin, validate fields,
+   reject filled _gotcha values (Formspree does this automatically), and return a 2xx status with JSON {"ok":true}
+   only after accepting the request. */
+const FORM_ADDRESS = "";
+
+(() => {
+  const form = document.getElementById("inquiry");
+  const status = document.getElementById("form-status");
+  const button = form.querySelector('button[type="submit"]');
+  const radios = [...form.querySelectorAll('input[name="role"]')];
+  const owner = document.getElementById("owner-fields");
+  const buyer = document.getElementById("buyer-fields");
+  const contact = document.getElementById("contact");
+  const preference = form.elements.namedItem("contact_preference");
+  const phone = form.elements.namedItem("phone");
+  let endpoint = "";
+  let busy = false;
+
+  try {
+    const url = new URL(FORM_ADDRESS.trim());
+    if (url.protocol === "https:" && !url.username && !url.password) endpoint = url.href;
+  } catch {
+    // Preview has no submission destination.
+  }
+
+  function chooseRole(role) {
+    const isBuyer = role === "buyer";
+    radios.forEach(radio => { radio.checked = radio.value === role; });
+    owner.hidden = owner.disabled = isBuyer;
+    buyer.hidden = buyer.disabled = !isBuyer;
+  }
+
+  function syncPhone() {
+    phone.required = preference.value === "phone";
+  }
+
+  function syncForm() {
+    chooseRole(radios.find(radio => radio.checked)?.value || "owner");
+    syncPhone();
+  }
+
+  preference.addEventListener("change", syncPhone);
+  radios.forEach(radio => {
+    radio.addEventListener("change", () => {
+      chooseRole(radio.value);
+      if (!busy) status.textContent = "";
+    });
+  });
+
+  document.querySelectorAll("a[data-role]").forEach(link => {
+    link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      chooseRole(link.dataset.role);
+      if (!busy) status.textContent = "";
+      contact.focus({ preventScroll:true });
+    });
+  });
+
+  window.addEventListener("pageshow", syncForm);
+
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (busy) return;
+    if (!endpoint) {
+      status.textContent = "This form isn’t connected yet. If I’ve already emailed you, you can reply directly.";
+      return;
+    }
+
+    status.textContent = "";
+    syncPhone();
+    if (!form.reportValidity()) return;
+
+    const payload = new FormData(form);
+    if (String(payload.get("_gotcha") || "").trim()) {
+      status.textContent = "This request wasn’t accepted. If I’ve already emailed you, you can reply directly.";
+      return;
+    }
+
+    busy = true;
+    button.disabled = true;
+    status.textContent = "Submitting your request…";
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+
+    try {
+      const response = await fetch(endpoint, {
+        method:"POST",
+        body:payload,
+        headers:{ Accept:"application/json" },
+        credentials:"omit",
+        redirect:"error",
+        signal:controller.signal
+      });
+      if (!response.ok) throw new Error("Submission not confirmed");
+      const result = await response.json();
+      if (result?.ok !== true) throw new Error("Submission not confirmed");
+
+      // Don’t erase changes made while the submitted request was in flight.
+      const current = new FormData(form);
+      if (JSON.stringify([...current]) === JSON.stringify([...payload])) {
+        form.reset();
+        chooseRole(payload.get("role"));
+        syncPhone();
+      }
+      status.textContent = "The form provider confirmed receipt of your request.";
+    } catch {
+      status.textContent = "I couldn’t confirm receipt. If I’ve already emailed you, you can reply directly.";
+    } finally {
+      clearTimeout(timeout);
+      busy = false;
+      button.disabled = false;
+    }
+  });
+
+  syncForm();
+  document.getElementById("setup-note").hidden = Boolean(endpoint);
+  form.hidden = false;
+  if (location.hash === "#contact") contact.focus({ preventScroll:true });
+})();
+</script>
+</body>
+</html>
